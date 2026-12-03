@@ -1,0 +1,23 @@
+{
+  "name": "ai-avatar-studio",
+  "version": "0.1.0",
+  "description": "Create a photoreal AI avatar of yourself from a few photos, then describe a scene and get back a finished video of your avatar, rendered with Seedance 2.5 on Artlist through its MCP.",
+  "author": {
+    "name": "Shashank Pandey",
+    "url": "https://github.com/shashank-pandey-stack"
+  },
+  "homepage": "https://github.com/shashank-pandey-stack/ai-avatar-studio",
+  "repository": "https://github.com/shashank-pandey-stack/ai-avatar-studio",
+  "license": "MIT",
+  "keywords": [
+    "ai-avatar",
+    "ai-clone",
+    "video",
+    "seedance",
+    "artlist",
+    "character-sheet",
+    "ugc"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

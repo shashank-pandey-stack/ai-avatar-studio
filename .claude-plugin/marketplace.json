@@ -1,0 +1,11 @@
+{
+  "name": "ai-avatar-studio",
+  "owner": { "name": "Shashank Pandey" },
+  "plugins": [
+    {
+      "name": "ai-avatar-studio",
+      "source": "./",
+      "description": "Photoreal AI avatar from your photos, then describe-it-get-the-video renders on Artlist (Seedance 2.5)."
+    }
+  ]
+}
